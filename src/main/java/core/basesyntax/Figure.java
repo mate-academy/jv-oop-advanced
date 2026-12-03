@@ -8,7 +8,7 @@ public abstract class Figure {
     public abstract double getArea();
     public abstract void draw();
 
-    private String color;
+    private final String color;
     public String getColor() {
         return color;
 

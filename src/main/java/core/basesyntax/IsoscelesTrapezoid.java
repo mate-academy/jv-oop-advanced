@@ -1,9 +1,9 @@
 package core.basesyntax;
 
 public class IsoscelesTrapezoid extends Figure {
-    private double bottomBase;
-    private double topBase;
-    private double height;
+    private final double bottomBase;
+    private final double topBase;
+    private final double height;
 
     public IsoscelesTrapezoid(String color, double bottomBase, double topBase, double height) {
         super(color);
