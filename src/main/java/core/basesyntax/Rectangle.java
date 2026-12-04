@@ -18,7 +18,7 @@ public class Rectangle extends Figure {
 
     @Override
     public void draw() {
-        System.out.println("Figure: rectangle, area: " + getArea() + " sq. units., length: " + length +
-            " units, width: " + width + " units, color: " + getColor());
+        System.out.println("Figure: rectangle, area: " + getArea() + " sq. units., length: "
+                + length + " units, width: " + width + " units, color: " + getColor());
     }
 }

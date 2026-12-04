@@ -19,7 +19,6 @@ public class FigureSupplier {
             Figure figure = new Square(color, 10);
             return figure;
 
-
         } else if (randomNumber == 2) {
             Figure figure = new Rectangle(color, 10, 5);
             return figure;
