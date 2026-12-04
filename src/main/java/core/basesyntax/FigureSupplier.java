@@ -12,7 +12,7 @@ public class FigureSupplier {
         String color = colorSupplier.getRandomColor();
 
         if (randomNumber == 0) {
-            return new Circle(color, 10);;
+            return new Circle(color, 10);
 
         } else if (randomNumber == 1) {
             return new Square(color, 10);
