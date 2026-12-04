@@ -12,8 +12,7 @@ public class RightTriangle extends Figure {
 
     @Override
     public double getArea() {
-        double rightTriangle = (firstLeg * secondLeg) / 2;
-        return rightTriangle;
+        return (firstLeg * secondLeg) / 2;
     }
 
     @Override
