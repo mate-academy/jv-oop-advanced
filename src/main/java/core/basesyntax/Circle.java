@@ -10,8 +10,7 @@ public class Circle extends Figure {
 
     @Override
     public double getArea() {
-        double circleArea = 3.14 * (radius * radius);
-        return circleArea;
+        return 3.14 * (radius * radius);
     }
 
     @Override

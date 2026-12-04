@@ -10,8 +10,7 @@ public class Square extends Figure {
 
     @Override
     public double getArea() {
-        double squareArea = side * side;
-        return squareArea;
+        return side * side;
     }
 
     @Override

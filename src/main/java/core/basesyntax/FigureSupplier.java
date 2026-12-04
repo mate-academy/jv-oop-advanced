@@ -12,30 +12,24 @@ public class FigureSupplier {
         String color = colorSupplier.getRandomColor();
 
         if (randomNumber == 0) {
-            Figure figure = new Circle(color, 10);
-            return figure;
+            return new Circle(color, 10);;
 
         } else if (randomNumber == 1) {
-            Figure figure = new Square(color, 10);
-            return figure;
+            return new Square(color, 10);
 
         } else if (randomNumber == 2) {
-            Figure figure = new Rectangle(color, 10, 5);
-            return figure;
+            return new Rectangle(color, 10, 5);
 
         } else if (randomNumber == 3) {
-            Figure figure = new RightTriangle(color, 10, 5);
-            return figure;
+            return new RightTriangle(color, 10, 5);
 
         } else {
-            Figure figure = new IsoscelesTrapezoid(color, 10, 5, 6);
-            return figure;
+            return new IsoscelesTrapezoid(color, 10, 5, 6);
         }
     }
 
     public Figure getDefaultFigure() {
-        Figure figure = new Circle("white", 10);
-        return figure;
+        return new Circle("white", 10);
 
     }
 }

@@ -14,8 +14,7 @@ public class IsoscelesTrapezoid extends Figure {
 
     @Override
     public double getArea() {
-        double isoscelesTrapezoid = ((bottomBase + topBase) * height) / 2;
-        return isoscelesTrapezoid;
+        return ((bottomBase + topBase) * height) / 2;
     }
 
     @Override
