@@ -9,7 +9,6 @@ public class FigureSupplier {
     private final Random random = new Random();
     private final ColorSupplier colorSupplier = new ColorSupplier();
 
-
     public Figure getRandomFigure() {
         int randomNumber = random.nextInt(FIGURE_COUNT);
         String color = colorSupplier.getRandomColor();
