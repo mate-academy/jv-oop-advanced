@@ -6,6 +6,7 @@ public class FigureSupplier {
     private static final int FIGURE_COUNT = 5;
     private static final int MIN_SIZE = 1;
     private static final int MAX_SIZE = 10;
+    private static final int RADIUS_CONST = 10;
     private final Random random = new Random();
     private final ColorSupplier colorSupplier = new ColorSupplier();
 
@@ -40,8 +41,8 @@ public class FigureSupplier {
     }
 
     public Figure getDefaultFigure() {
-        int radius = MAX_SIZE;
-        return new Circle("white", MAX_SIZE);
+        int radius = RADIUS_CONST;
+        return new Circle("white", RADIUS_CONST);
 
     }
 }
