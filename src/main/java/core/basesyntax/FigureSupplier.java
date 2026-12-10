@@ -40,6 +40,7 @@ public class FigureSupplier {
     }
 
     public Figure getDefaultFigure() {
+        int radius = MAX_SIZE;
         return new Circle("white", 10);
 
     }
