@@ -41,7 +41,6 @@ public class FigureSupplier {
     }
 
     public Figure getDefaultFigure() {
-        int radius = RADIUS_CONST;
         return new Circle("white", RADIUS_CONST);
 
     }
