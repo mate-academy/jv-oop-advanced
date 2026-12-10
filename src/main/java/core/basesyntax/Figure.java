@@ -7,12 +7,7 @@ public abstract class Figure implements AreaCalculator, Drawable {
         this.color = color;
     }
 
-    public abstract double getArea();
-
-    public abstract void draw();
-
     public String getColor() {
         return color;
-
     }
 }

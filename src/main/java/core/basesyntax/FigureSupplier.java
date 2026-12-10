@@ -5,26 +5,37 @@ import java.util.Random;
 public class FigureSupplier {
     private final Random random = new Random();
     private final ColorSupplier colorSupplier = new ColorSupplier();
+    private static final int FIGURE_COUNT = 5;
+    private static final int MIN_SIZE = 1;
+    private static final int MAX_SIZE = 10;
 
     public Figure getRandomFigure() {
-        int randomNumber = random.nextInt(5);
-
+        int randomNumber = random.nextInt(FIGURE_COUNT);
         String color = colorSupplier.getRandomColor();
 
         if (randomNumber == 0) {
-            return new Circle(color, 10);
+            int randomRadius = random.nextInt(MAX_SIZE) + MIN_SIZE;
+            return new Circle(color, randomRadius);
 
         } else if (randomNumber == 1) {
-            return new Square(color, 10);
+            int randomSide = random.nextInt(MAX_SIZE) + MIN_SIZE;
+            return new Square(color, randomSide);
 
         } else if (randomNumber == 2) {
-            return new Rectangle(color, 10, 5);
+            int randomLength = random.nextInt(MAX_SIZE) + MIN_SIZE;
+            int randomWidth = random.nextInt(MAX_SIZE) + MIN_SIZE;
+            return new Rectangle(color, randomLength, randomWidth);
 
         } else if (randomNumber == 3) {
-            return new RightTriangle(color, 10, 5);
+            int randomFirstLeg = random.nextInt(MAX_SIZE) + MIN_SIZE;
+            int randomSecondLeg = random.nextInt(MAX_SIZE) + MIN_SIZE;
+            return new RightTriangle(color, randomFirstLeg, randomSecondLeg);
 
         } else {
-            return new IsoscelesTrapezoid(color, 10, 5, 6);
+            int randomBottomBase = random.nextInt(MAX_SIZE) + MIN_SIZE;
+            int randomTopBase = random.nextInt(MAX_SIZE) + MIN_SIZE;
+            int randomHeight = random.nextInt(MAX_SIZE) + MIN_SIZE;
+            return new IsoscelesTrapezoid(color, randomBottomBase, randomTopBase, randomHeight);
         }
     }
 

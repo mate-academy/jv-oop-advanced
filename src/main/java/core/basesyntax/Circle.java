@@ -2,6 +2,7 @@ package core.basesyntax;
 
 public class Circle extends Figure {
     private final double radius;
+    private static final double PI = 3.14;
 
     public Circle(String color, double radius) {
         super(color);
@@ -10,7 +11,7 @@ public class Circle extends Figure {
 
     @Override
     public double getArea() {
-        return 3.14 * (radius * radius);
+        return PI * (radius * radius);
     }
 
     @Override
