@@ -42,6 +42,5 @@ public class FigureSupplier {
 
     public Figure getDefaultFigure() {
         return new Circle("white", DEFAULT_RADIUS);
-
     }
 }
