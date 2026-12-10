@@ -1,6 +1,6 @@
 package core.basesyntax;
 
-public class Circle extends Figure {
+public class Circle extends Figure implements AreaCalculator, Drawable {
     private static final double PI = Math.PI;
     private final double radius;
 
