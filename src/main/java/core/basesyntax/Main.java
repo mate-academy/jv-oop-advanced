@@ -8,15 +8,12 @@ public class Main {
         Figure[] figures = new Figure[FIGURES_COUNT];
         FigureSupplier figureSupplier = new FigureSupplier();
 
-        for (int i = 0; i < figures.length / HALF; i++) {
-            figures[i] = figureSupplier.getRandomFigure();
-        }
-
-        for (int i = figures.length / HALF; i < figures.length; i++) {
-            figures[i] = figureSupplier.getDefaultFigure();
-        }
-
         for (int i = 0; i < figures.length; i++) {
+            if (i < figures.length / HALF) {
+                figures[i] = figureSupplier.getRandomFigure();
+            } else {
+                figures[i] = figureSupplier.getDefaultFigure();
+            }
             figures[i].draw();
         }
     }

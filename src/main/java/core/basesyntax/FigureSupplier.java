@@ -10,37 +10,41 @@ public class FigureSupplier {
     private final Random random = new Random();
     private final ColorSupplier colorSupplier = new ColorSupplier();
 
+    private int getRandomSize() {
+        return random.nextInt(MAX_SIZE) + MIN_SIZE;
+    }
+
     public Figure getRandomFigure() {
         int randomNumber = random.nextInt(FIGURE_COUNT);
-        String color = colorSupplier.getRandomColor();
+        Color color = colorSupplier.getRandomColor();
 
         if (randomNumber == 0) {
-            int randomRadius = random.nextInt(MAX_SIZE) + MIN_SIZE;
+            int randomRadius = getRandomSize();
             return new Circle(color, randomRadius);
 
         } else if (randomNumber == 1) {
-            int randomSide = random.nextInt(MAX_SIZE) + MIN_SIZE;
+            int randomSide = getRandomSize();
             return new Square(color, randomSide);
 
         } else if (randomNumber == 2) {
-            int randomLength = random.nextInt(MAX_SIZE) + MIN_SIZE;
-            int randomWidth = random.nextInt(MAX_SIZE) + MIN_SIZE;
+            int randomLength = getRandomSize();
+            int randomWidth = getRandomSize();
             return new Rectangle(color, randomLength, randomWidth);
 
         } else if (randomNumber == 3) {
-            int randomFirstLeg = random.nextInt(MAX_SIZE) + MIN_SIZE;
-            int randomSecondLeg = random.nextInt(MAX_SIZE) + MIN_SIZE;
+            int randomFirstLeg = getRandomSize();
+            int randomSecondLeg = getRandomSize();
             return new RightTriangle(color, randomFirstLeg, randomSecondLeg);
 
         } else {
-            int randomBottomBase = random.nextInt(MAX_SIZE) + MIN_SIZE;
-            int randomTopBase = random.nextInt(MAX_SIZE) + MIN_SIZE;
-            int randomHeight = random.nextInt(MAX_SIZE) + MIN_SIZE;
+            int randomBottomBase = getRandomSize();
+            int randomTopBase = getRandomSize();
+            int randomHeight = getRandomSize();
             return new IsoscelesTrapezoid(color, randomBottomBase, randomTopBase, randomHeight);
         }
     }
 
     public Figure getDefaultFigure() {
-        return new Circle("white", DEFAULT_RADIUS);
+        return new Circle(Color.WHITE, DEFAULT_RADIUS);
     }
 }

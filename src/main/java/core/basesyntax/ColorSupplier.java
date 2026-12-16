@@ -3,10 +3,11 @@ package core.basesyntax;
 import java.util.Random;
 
 public class ColorSupplier {
-    private final String[] colors = {"red", "blue", "green", "white", "black", "yellow"};
+    private final Color[] colors = { Color.RED, Color.BLUE, Color.GREEN,
+            Color.WHITE, Color.BLACK, Color.YELLOW };
     private final Random random = new Random();
 
-    public String getRandomColor() {
+    public Color getRandomColor() {
         return colors[random.nextInt(colors.length)];
     }
 }

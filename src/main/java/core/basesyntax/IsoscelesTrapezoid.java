@@ -5,7 +5,7 @@ public class IsoscelesTrapezoid extends Figure {
     private final double topBase;
     private final double height;
 
-    public IsoscelesTrapezoid(String color, double bottomBase, double topBase, double height) {
+    public IsoscelesTrapezoid(Color color, double bottomBase, double topBase, double height) {
         super(color);
         this.bottomBase = bottomBase;
         this.topBase = topBase;
