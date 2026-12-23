@@ -3,10 +3,10 @@ package core.basesyntax;
 import java.util.Random;
 
 public class FigureSupplier {
+    private static final int MAX_SIZE = 10;
+
     private final ColorSupplier colorSupplier = new ColorSupplier();
     private final Random random = new Random();
-
-    private static final int MAX_SIZE = 10;
 
     public Figure getRandomFigure() {
         String color = colorSupplier.getRandomColor();
