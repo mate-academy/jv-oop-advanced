@@ -11,11 +11,4 @@ public abstract class Figure implements Calculator, Drawable {
     public String getColor() {
         return color;
     }
-
-    @Override
-    public String toString() {
-        return "Figure with color: " + color;
-    }
 }
-
-

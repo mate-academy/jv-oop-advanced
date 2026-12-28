@@ -12,7 +12,7 @@ public class Rectangle extends Figure {
 
     @Override
     public double getArea() {
-        return side1 * side2 / 2;
+        return side1 * side2;
     }
 
     @Override
