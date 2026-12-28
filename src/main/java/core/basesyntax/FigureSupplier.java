@@ -17,16 +17,24 @@ public class FigureSupplier {
 
         switch (random.nextInt(figure_count_limit)) {
             case 0:
-                return new Square(random.nextInt(100), color);
+                int side = random.nextInt(size_limit);
+                return new Square(side, color);
             case 1:
-                return new Circle(color, random.nextInt(100));
+                int radius = random.nextInt(size_limit);
+                return new Circle(color, radius);
             case 2:
-                return new Rectangle(color, random.nextInt(100), random.nextInt(100));
+                int side1 = random.nextInt(size_limit);
+                int side2 = random.nextInt(size_limit);
+                return new Rectangle(color, side1, side2);
             case 3:
-                return new RightTriangle(color, random.nextInt(100), random.nextInt(100));
+                int firstLeg = random.nextInt(size_limit);
+                int secondLeg = random.nextInt(size_limit);
+                return new RightTriangle(color, firstLeg, secondLeg);
             default:
-                return new IsoscelesTrapezoid(color, random.nextInt(100),
-                        random.nextInt(100), random.nextInt(100));
+                int firstSide = random.nextInt(size_limit);
+                int secondSide = random.nextInt(size_limit);
+                int height = random.nextInt(size_limit);
+                return new IsoscelesTrapezoid(color, firstSide, secondSide, height);
         }
     }
 

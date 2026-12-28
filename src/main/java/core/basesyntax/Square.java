@@ -1,7 +1,6 @@
 package core.basesyntax;
 
 public class Square extends Figure {
-
     private int side;
 
     public Square(int side, String color) {
@@ -10,8 +9,8 @@ public class Square extends Figure {
     }
 
     @Override
-    public int getArea() {
-        return (int) side * side;
+    public double getArea() {
+        return side * side;
     }
 
     @Override

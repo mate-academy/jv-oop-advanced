@@ -5,14 +5,14 @@ public class Circle extends Figure {
     private static final double letter_p = 3.14;
     private double radius;
 
-    public Circle(String color, int radius) {
+    public Circle(String color, double radius) {
         super(color);
         this.radius = radius;
     }
 
     @Override
-    public int getArea() {
-        return (int) ((double) radius * radius * letter_p);
+    public double getArea() {
+        return radius * radius * letter_p;
     }
 
     @Override

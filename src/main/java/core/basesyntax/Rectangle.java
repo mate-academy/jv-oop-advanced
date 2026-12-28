@@ -11,13 +11,13 @@ public class Rectangle extends Figure {
     }
 
     @Override
-    public int getArea() {
-        return (int) ((double) (side1 * side2) / 2);
+    public double getArea() {
+        return side1 * side2 / 2;
     }
 
     @Override
     public void draw() {
         System.out.println("Rectangle with sides " + side1 + " and "
-                + side1 + " has area " + getArea() + " and color: " + getColor());
+                + side2 + " has area " + getArea() + " and color: " + getColor());
     }
 }

@@ -7,7 +7,7 @@ public class ColorSupplier {
 
     public String getRandomColor() {
         Colors[] color = Colors.values();
-        int index = new Random().nextInt(color.length);
+        int index = random.nextInt(color.length);
         return color[index].name();
     }
 }

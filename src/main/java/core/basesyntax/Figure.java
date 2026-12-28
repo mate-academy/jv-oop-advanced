@@ -1,6 +1,6 @@
 package core.basesyntax;
 
-public abstract class Figure implements Calculator, DrawFigure {
+public abstract class Figure implements Calculator, Drawable {
 
     private String color;
 
